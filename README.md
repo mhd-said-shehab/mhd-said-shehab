@@ -1,6 +1,7 @@
 
 <!-- Professional Branding -->
 
+
 <p align="center">
   <img src="./profile-banner.svg" width="100%" alt="Mohammed Shehab | Software Development and Technology"/>
 </p>
@@ -9,20 +10,23 @@
   <img src="./profile-typing.svg" width="85%" alt="Learn. Build. Solve."/>
 </p>
 
+<h3 align="center">
+  IT Programming Student at NSCC
+</h3>
+
 <p align="center">
-  <strong>IT Programming Student at NSCC</strong>
-  <br/>
-  Halifax, Nova Scotia, Canada
+  Open to Internships & Entry-Level IT Opportunities
 </p>
 
 <p align="center">
-  <a href="mailto:mhd.shehab.it@gmail.com">
-    <img src="https://img.shields.io/badge/Email-405570?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me by email"/>
-  </a>
-  <img src="https://img.shields.io/badge/Open%20to-IT%20Opportunities-0B1120?style=for-the-badge" alt="Open to IT opportunities"/>
+  <a href="mailto:mhd.shehab.it@gmail.com">Email Me</a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/mhd-said-shehab?tab=repositories">Explore My Projects</a>
 </p>
 
 ---
+
+
 
 ## About Me
 
