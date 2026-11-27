@@ -1,35 +1,38 @@
 
-<h1 align="center">Mohammed Shehab</h1>
-
-<h3 align="center">
-  IT Programming Student | Aspiring Software Developer
-</h3>
+<!-- Professional Branding -->
 
 <p align="center">
+  <img src="./profile-banner.svg" width="100%" alt="Mohammed Shehab | Software Development and Technology"/>
+</p>
+
+<p align="center">
+  <img src="./profile-typing.svg" width="85%" alt="Learn. Build. Solve."/>
+</p>
+
+<p align="center">
+  <strong>IT Programming Student at NSCC</strong>
+  <br/>
   Halifax, Nova Scotia, Canada
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20IT%20Opportunities-0B1120?style=for-the-badge" alt="Open to opportunities"/>
-</p>
-
-<p align="center">
-  <i>Learn continuously. Build with purpose.</i>
+  <a href="mailto:mhd.shehab.it@gmail.com">
+    <img src="https://img.shields.io/badge/Email-405570?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me by email"/>
+  </a>
+  <img src="https://img.shields.io/badge/Open%20to-IT%20Opportunities-0B1120?style=for-the-badge" alt="Open to IT opportunities"/>
 </p>
 
 ---
 
 ## About Me
 
-I am a second-year IT Programming student at Nova Scotia Community College (NSCC), with an interest in software development, technology, and practical problem-solving.
+I am a second-year IT Programming student at **Nova Scotia Community College (NSCC)**, with a strong interest in software development, technology, and practical problem-solving.
 
-My academic background includes programming, object-oriented development, web technologies, databases, networking, operating systems, systems analysis, and project management.
+I am building my technical foundation through academic coursework, programming projects, and independent learning through Coursera.
 
-I am continuously expanding my technical knowledge through coursework, hands-on projects, and independent learning through Coursera.
+My long-term academic goal is to continue my education at **Dalhousie University** through the NSCC diploma-to-degree pathway, subject to admission and transfer requirements.
 
-My long-term academic goal is to continue my education at Dalhousie University through the NSCC diploma-to-degree pathway.
-
-I am open to internships, entry-level technology opportunities, professional connections, and collaborative projects.
+I welcome internship opportunities, entry-level IT positions, professional connections, and collaborative projects.
 
 ---
 
@@ -38,13 +41,13 @@ I am open to internships, entry-level technology opportunities, professional con
 ### Programming & Web Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,java,html,css,js" alt="C, Java, HTML, CSS and JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=c,java,html,css,js&theme=dark" alt="C, Java, HTML, CSS and JavaScript"/>
 </p>
 
-- C Programming
-- Java & Object-Oriented Programming
-- HTML5 & CSS3
-- JavaScript & Client-Side Programming
+- C and Java Programming
+- Object-Oriented Programming
+- HTML5, CSS3 and JavaScript
+- Client-Side Programming
 
 ### Databases
 
@@ -55,7 +58,7 @@ I am open to internships, entry-level technology opportunities, professional con
 ### Networking & Operating Systems
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,windows" alt="Linux and Windows"/>
+  <img src="https://skillicons.dev/icons?i=linux,windows&theme=dark" alt="Linux and Windows"/>
 </p>
 
 - Cisco Networking Fundamentals
@@ -67,9 +70,8 @@ I am open to internships, entry-level technology opportunities, professional con
 
 - Systems Analysis and Design
 - Requirements Analysis
-- Project Planning
+- Project Planning and Documentation
 - Team Collaboration
-- Technical Documentation
 - Professional Practice in IT
 
 ---
@@ -77,7 +79,7 @@ I am open to internships, entry-level technology opportunities, professional con
 ## Currently Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,cpp,kotlin,androidstudio,visualstudio,git,github&perline=5" alt="Technologies currently learning"/>
+  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,cpp,kotlin,androidstudio,visualstudio,git,github&theme=dark&perline=9" alt="Current learning technologies"/>
 </p>
 
 | Technology | Learning Focus |
@@ -92,15 +94,14 @@ I am open to internships, entry-level technology opportunities, professional con
 
 ---
 
-## Education
+## Education & Academic Journey
 
-### Nova Scotia Community College (NSCC)
+### Nova Scotia Community College
 
-**IT Programming Diploma**
-
+**IT Programming Diploma**  
 2025 – Present | Nova Scotia, Canada
 
-#### Academic Highlights
+### Academic Highlights
 
 Achieved 100% in five completed courses:
 
@@ -114,25 +115,21 @@ Achieved 100% in five completed courses:
 
 **Dalhousie University**
 
-Intend to pursue a computer science degree through the NSCC diploma-to-degree pathway, subject to admission and transfer requirements.
+Planned continuation into a computer science degree through the NSCC diploma-to-degree pathway.
 
 ---
 
 ## Professional Development
 
-I complement my academic education with independent learning and professional development through Coursera.
+I actively pursue independent learning through Coursera to complement my academic education.
 
-**Current learning focus:**
-
-- Python Programming
-- Software Development
-- Technical Problem-Solving
+**Current focus:** Python programming and technical problem-solving.
 
 ---
 
 ## Career Interests
 
-- Software Engineering & Development
+- Software Development
 - Web Application Development
 - Mobile Application Development
 - Database Applications
@@ -140,22 +137,18 @@ I complement my academic education with independent learning and professional de
 
 ---
 
-## Connect With Me
+## Let's Connect
 
-I welcome opportunities to connect with recruiters, technology professionals, and fellow developers.
+I welcome opportunities to connect with technology professionals, recruiters, and fellow developers.
 
-<p>
-  <a href="mailto:mhd.shehab.it@gmail.com">
-    <img src="https://img.shields.io/badge/Email-405570?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+**Email:** [mhd.shehab.it@gmail.com](mailto:mhd.shehab.it@gmail.com)
 
 ---
 
 <p align="center">
-  <strong>LEARN. BUILD. SOLVE.</strong>
+  <strong>Learn continuously. Build with purpose.</strong>
 </p>
 
 <p align="center">
-  Mohammed Shehab | Software & Technology
+  Mohammed Shehab | Software Development & Technology
 </p>
