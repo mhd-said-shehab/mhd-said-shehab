@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Mohammed Shehab | Software Development &amp; Technology</title>
+  <desc id="desc">Personal developer banner in midnight navy and titanium blue, with an abstract circuit pattern and MS monogram.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1120"/><stop offset="1" stop-color="#23374F"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#405570" stop-opacity=".55"/><stop offset="1" stop-color="#405570" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#38BDF8" stroke-opacity=".10"/></pattern>
+    <clipPath id="bounds"><rect width="1200" height="320" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect x="780" width="420" height="320" fill="url(#grid)"/>
+    <ellipse cx="1025" cy="145" rx="305" ry="245" fill="url(#glow)"/>
+    <g fill="none" stroke="#38BDF8" stroke-width="1.6" opacity=".38" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1200 38H1118L1084 72H1038M1200 70H1144L1110 104H1090M1200 254H1118L1084 220H1055M1200 286H1148L1118 256H1085"/>
+      <path d="M806 0V42L852 88H893M840 0V24L874 58H937M800 320V274L850 224H897M842 320V288L877 253H929"/>
+      <circle cx="1038" cy="72" r="4"/><circle cx="1090" cy="104" r="4"/><circle cx="1055" cy="220" r="4"/><circle cx="1085" cy="256" r="4"/><circle cx="893" cy="88" r="4"/><circle cx="937" cy="58" r="4"/><circle cx="897" cy="224" r="4"/><circle cx="929" cy="253" r="4"/>
+    </g>
+    <rect x="48" y="60" width="5" height="199" rx="2.5" fill="#38BDF8"/>
+    <g font-family="DejaVu Sans, Arial, sans-serif">
+      <text x="79" y="83" font-size="19" font-weight="600" letter-spacing="4.2" fill="#38BDF8">DEVELOPER PORTFOLIO</text>
+      <text x="74" y="157" font-size="70" font-weight="700" letter-spacing="-2" fill="#F8FAFC">Mohammed Shehab</text>
+      <text x="79" y="204" font-size="30" fill="#CBD5E1">Software Development &amp; Technology</text>
+      <text x="80" y="251" font-size="21" fill="#94A3B8">Halifax, Nova Scotia, Canada</text>
+      <g transform="translate(998 160)">
+        <rect x="-104" y="-80" width="208" height="160" rx="20" fill="#0B1120" fill-opacity=".68" stroke="#405570" stroke-width="1.5"/>
+        <path d="M-67 -24L-93 0l26 24M67 -24L93 0L67 24" fill="none" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="0" y="20" text-anchor="middle" font-size="54" font-weight="700" letter-spacing="-3" fill="#F8FAFC">MS</text>
+        <path d="M-25 45H25" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </g>
+    <path d="M0 318H1200" stroke="#38BDF8" opacity=".42" stroke-width="2"/>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="318.5" rx="15" fill="none" stroke="#405570" stroke-width="1.5"/>
+</svg>
