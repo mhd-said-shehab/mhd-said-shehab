@@ -17,13 +17,13 @@
 </p>
 
 <p align="center">
-  <a href="./Mohammed_Shehab_Resume_Public.pdf"><strong>View My Résumé</strong></a>
+  <a href="./Mohammed_Shehab_Resume_Public.pdf"><img src="./assets/icons/resume.svg" width="16" height="16" alt=""/> <strong>View My Résumé</strong></a>
   &nbsp; | &nbsp;
-  <a href="https://www.linkedin.com/in/mhd-said-shehab/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/mhd-said-shehab/"><img src="./assets/icons/linkedin.svg" width="16" height="16" alt=""/> LinkedIn</a>
   &nbsp; | &nbsp;
-  <a href="mailto:mhd.shehab.it@gmail.com">Email Me</a>
+  <a href="mailto:mhd.shehab.it@gmail.com"><img src="./assets/icons/contact.svg" width="16" height="16" alt=""/> Email Me</a>
   &nbsp; | &nbsp;
-  <a href="https://github.com/mhd-said-shehab?tab=repositories">Repositories</a>
+  <a href="https://github.com/mhd-said-shehab?tab=repositories"><img src="./assets/icons/projects.svg" width="16" height="16" alt=""/> Repositories</a>
 </p>
 
 ---
