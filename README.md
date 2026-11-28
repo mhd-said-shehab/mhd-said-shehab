@@ -169,6 +169,11 @@ Additional coursework includes object-oriented programming, database fundamental
 
 I complement my college education with independent technical training through Cisco Networking Academy, LinkedIn Learning and Coursera.
 
+<a href="https://github.com/mhd-said-shehab/certificates">
+  <img src="./assets/icons/education.svg" width="18" height="18" alt=""/>
+  <strong>View My Certificates</strong>
+</a>
+
 ### Cisco Networking Academy
 
 - **HTML Essentials** — November 2025
