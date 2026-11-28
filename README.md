@@ -1,8 +1,3 @@
-<!-- ================================================== -->
-<!-- MOHAMMED SHEHAB | PROFESSIONAL GITHUB PROFILE      -->
-<!-- Learn. Build. Solve.                               -->
-<!-- ================================================== -->
-
 <!-- Professional Branding -->
 
 <p align="center">
@@ -18,15 +13,7 @@
 </h3>
 
 <p align="center">
-  Software Development • Mobile Applications • Web Technologies • IT Systems
-</p>
-
-<p align="center">
-  Halifax, Nova Scotia, Canada
-</p>
-
-<p align="center">
-  <strong>Open to Co-op, Internships & Entry-Level IT Opportunities</strong>
+  Halifax, Nova Scotia · Open to co-op, internships and entry-level IT opportunities
 </p>
 
 <p align="center">
@@ -36,138 +23,125 @@
   &nbsp; | &nbsp;
   <a href="mailto:mhd.shehab.it@gmail.com">Email Me</a>
   &nbsp; | &nbsp;
-  <a href="https://github.com/mhd-said-shehab?tab=repositories">Explore My Projects</a>
+  <a href="https://github.com/mhd-said-shehab?tab=repositories">Repositories</a>
 </p>
 
 ---
 
-## About Me
+## <img src="./assets/icons/about.svg" width="20" height="20" alt=""/> About Me
 
-I am a second-year IT Programming student at **Nova Scotia Community College (NSCC)**, expecting to graduate in May 2027.
+I'm a second-year IT Programming student at **Nova Scotia Community College (NSCC)**, expecting to graduate in May 2027.
 
-I am passionate about software development, technology, and solving practical problems through programming. My academic and personal projects have given me hands-on experience in object-oriented programming, Android development, REST API integration, relational databases, and software design.
+I enjoy building applications, working with databases and solving practical IT problems. Soccer is a personal interest that has inspired several of my programming projects.
 
-Alongside my studies, I supervise a team of five employees and have trained four new team members, developing leadership, communication, accountability, and organizational skills.
-
-My goal is to build reliable, maintainable software, continuously develop my technical abilities, and contribute to meaningful technology solutions.
+Outside college, I supervise five employees and have trained four new team members. I bring that same sense of responsibility to my technical work.
 
 ---
 
-## Project Highlights
+## <img src="./assets/icons/projects.svg" width="20" height="20" alt=""/> Project Highlights
 
-A selection of my academic and personal development projects. Repository publication, documentation, and further testing are currently being prepared.
+Selected academic and personal projects. Repository publication, documentation and further testing are being prepared.
 
 | Project | Technologies | Overview |
 | :--- | :--- | :--- |
-| **ExpenseTracker** | Kotlin, Jetpack Compose, Room, Retrofit | Android expense management application with persistent storage and currency conversion. |
-| **FootballHub** | Kotlin, Jetpack Compose, Retrofit, REST API | Personal Android application designed to display La Liga match information with loading, error, and retry states. |
-| **Soccer Quiz — Java** | Java, OOP, Multithreading | Console-based quiz application featuring timed questions, scoring, difficulty levels, and object-oriented design. |
-| **Soccer Quiz — C++** | C++, OOP, STL | Modular quiz application with input validation, scoring, and replay functionality. |
-| **Soccer Quiz Database** | SQL, Microsoft SQL Server | Six-table relational database with player records, relationships, queries, and leaderboard reporting. |
-| **Systems Analysis & Design** | UML, Requirements Analysis | System specifications, use cases, requirements, and software testing documentation. |
+| **ExpenseTracker** — Academic | Kotlin, Jetpack Compose, Room, Retrofit | Android expense management, persistent local storage and currency conversion. |
+| **FootballHub** — Personal | Kotlin, Jetpack Compose, Retrofit | La Liga match information through a REST API, with loading, error and retry states. |
+| **Soccer Quiz — Java** — Academic | Java, OOP, Multithreading | Timed questions, scoring, difficulty levels and object-oriented design. |
+| **Soccer Quiz — C++** — Academic | C++, OOP, STL | Modular quiz application with input validation, scoring and replay functionality. |
+| **Soccer Quiz Database** — Academic | SQL, Microsoft SQL Server | Six-table relational database, queries and leaderboard reporting. |
+| **Systems Analysis & Design** — Academic | UML, Requirements Analysis | System specifications, requirements, use cases and test documentation. |
 
 ### Current Projects
 
 - Java web application development using Spring Boot.
 - Advanced C# / .NET programming and machine learning coursework.
-- Collaborative software project planning and documentation.
+- Collaborative project planning and documentation.
 
 ---
 
-## Technical Skills
+## <img src="./assets/icons/skills.svg" width="20" height="20" alt=""/> Technical Skills
 
 ### Programming & Web Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,kotlin,html,css,js&theme=dark" alt="C, C++, Java, Kotlin, HTML, CSS and JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,kotlin,html,css,js&amp;theme=dark" alt="C, C++, Java, Kotlin, HTML, CSS and JavaScript"/>
 </p>
 
 - C, C++, Java and Kotlin
-- Object-Oriented Programming
 - HTML5, CSS3 and JavaScript
+- Object-Oriented Programming
 - Client-Side Programming
-- Programming Logic and Problem-Solving
 
-### Mobile & Application Development
+### Mobile Application Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=androidstudio,gradle&theme=dark" alt="Android Studio and Gradle"/>
+  <img src="https://skillicons.dev/icons?i=androidstudio,gradle&amp;theme=dark" alt="Android Studio and Gradle"/>
 </p>
 
 - Android Studio and Jetpack Compose
+- Room and Retrofit
 - REST API Integration
-- Retrofit and Room
 - Application State Management
 - Application Design and Debugging
 
 ### Databases
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Relational database technologies"/>
-</p>
-
 - SQL and Microsoft SQL Server
-- MySQL Fundamentals
 - Relational Database Design
 - CRUD Operations
 - Database Normalization
-- SQL Queries and Relationships
+- Queries and Relationships
 
 ### Networking & Operating Systems
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows&theme=dark" alt="Linux, Ubuntu and Windows"/>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows&amp;theme=dark" alt="Linux, Ubuntu and Windows"/>
 </p>
 
 - Cisco Networking Fundamentals
 - Cisco Packet Tracer
 - Networking and Security Fundamentals
-- Linux Command Line and Administration
-- Windows Administration
+- Linux and Windows Administration
 - Network Configuration and Troubleshooting
 
 ### Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,androidstudio&theme=dark" alt="Development tools"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&amp;theme=dark" alt="Git, GitHub, Visual Studio Code and Visual Studio"/>
 </p>
 
 - Git and GitHub
 - Visual Studio Code
 - Visual Studio
 - Android Studio
-- Debugging and Development Workflows
 
 ### Systems Analysis & Project Management
 
-- Systems Analysis and Design
 - Requirements Analysis
+- Systems Analysis and Design
 - UML and Use Cases
-- Project Planning and Documentation
 - Software Testing Fundamentals
+- Project Planning and Documentation
 - Team Collaboration
-- Professional Practice in IT
 
----
-
-## Currently Developing
+### Currently Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,spring&theme=dark" alt="C Sharp, .NET, Python and Spring"/>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,spring&amp;theme=dark" alt="C Sharp, .NET, Python and Spring"/>
 </p>
 
 | Technology | Learning Focus |
 | :--- | :--- |
 | C# / .NET | Application development and advanced programming |
-| Python | Programming, automation, and problem-solving |
+| Python | Programming and problem-solving |
 | Spring Boot | Java web application development |
 | Machine Learning | Foundational concepts and practical applications |
 | Software Testing | Unit testing and integration testing |
-| Git & GitHub | Professional version control and collaboration |
+| Git & GitHub | Version control and collaboration workflows |
 
 ---
 
-## Education & Academic Achievements
+## <img src="./assets/icons/education.svg" width="20" height="20" alt=""/> Education
 
 ### Nova Scotia Community College (NSCC)
 
@@ -187,13 +161,13 @@ Achieved **100% in five completed technical courses:**
 | Programming in C | 100% |
 | Client-Side Programming | 100% |
 
-Additional coursework includes object-oriented programming, database fundamentals, Windows administration, systems analysis, mobile development, and project management.
+Additional coursework includes object-oriented programming, database fundamentals, Windows administration, systems analysis, mobile development and project management.
 
 ---
 
-## Professional Development
+## <img src="./assets/icons/learning.svg" width="20" height="20" alt=""/> Professional Development
 
-I actively complement my college education with independent technical training and continuous professional development.
+I complement my college education with independent technical training through Cisco Networking Academy, LinkedIn Learning and Coursera.
 
 ### Cisco Networking Academy
 
@@ -214,39 +188,35 @@ Selected completed courses:
 - Raspberry Pi Essential Training
 - What Is Generative AI?
 
-Additional professional development includes communication, time management, business relationships, and self-motivation.
+Additional training includes communication, time management, business relationships and self-motivation.
 
 ### Coursera
 
 - Python programming coursework
-- Independent technical and professional development
+- Independent technical development
 
 ---
 
-## Professional Experience
+## <img src="./assets/icons/experience.svg" width="20" height="20" alt=""/> Experience & Community
 
 ### Management & Leadership
 
 - Supervise a team of five employees.
 - Trained four new team members.
-- Manage daily operations, customer service, inventory, and workplace responsibilities while pursuing college studies.
+- Manage daily restaurant operations, inventory and customer service while pursuing college studies.
 
 ### Practical IT Experience
 
 - Installed and configured eight network-connected security cameras.
-- Performed physical installation, cable routing, network connectivity, remote viewing configuration, and troubleshooting.
+- Performed physical installation, cable routing, network configuration, remote viewing setup and connectivity troubleshooting.
 
 ### Community & Volunteering
 
-- Youth soccer coaching and technical skill development.
-- Community event organization and coordination.
-- Volunteering at community events serving 50+ attendees.
+- Progressed from youth soccer volunteering to coaching.
+- Provided technical soccer instruction and supported youth skill development.
+- Assisted with organizing community events serving 50+ attendees.
 
-These experiences complement my technical education through leadership, teamwork, responsibility, and practical problem-solving.
-
----
-
-## Languages
+### Languages
 
 | Language | Proficiency |
 | :--- | :--- |
@@ -256,21 +226,11 @@ These experiences complement my technical education through leadership, teamwork
 
 ---
 
-## Career Interests
+## <img src="./assets/icons/contact.svg" width="20" height="20" alt=""/> Connect
 
-- Software Engineering & Development
-- Full-Stack Web Development
-- Mobile Application Development
-- Database Applications
-- Cloud Computing
-- Networking & IT Systems
-- Artificial Intelligence & Machine Learning
+I'm interested in software development, mobile and web applications, database systems and practical IT solutions.
 
----
-
-## Let's Connect
-
-I welcome professional connections, collaborative projects, co-op placements, internships, and entry-level technology opportunities.
+I welcome professional connections, collaborative projects, co-op placements, internships and entry-level technology opportunities.
 
 - **Résumé:** [View My Professional Résumé](./Mohammed_Shehab_Resume_Public.pdf)
 - **LinkedIn:** [Connect with Me](https://www.linkedin.com/in/mhd-said-shehab/)
